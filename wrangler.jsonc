@@ -10,8 +10,8 @@
 		"run_worker_first": ["/"]
 	},
 	"vars": {
-		"ROUTE_ADDRESS": "support@company.example",
-		"FORWARD_TO": "owner@mailbox.example",
+		"ROUTE_ADDRESS": "support@afterglowhub.net",
+		"FORWARD_TO": "eiwvqui@gmail.com",
 		"ALLOWED_SENDERS": "trusted@partner.example"
 	},
 	// Uncomment this top-level section after replacing the example address.
